@@ -1,0 +1,154 @@
+{
+  "theme": "dark",
+  "archetype": "5",
+  "archetype_name": "Jewel & Luxury / Swiss High-Contrast Hybrid (Executive AI)",
+  "brand_name": "ORI",
+  "mood": "calm confidence, high trust, advanced capability, executive-ready",
+  "colors": {
+    "background": {
+      "default": "#0B101E",
+      "card": "#111827",
+      "elevated": "#1A233A",
+      "glass": "rgba(17, 24, 39, 0.6)"
+    },
+    "primary": {
+      "default": "#00E5FF",
+      "hover": "#33EFFF",
+      "active": "#00B8CC",
+      "glow": "rgba(0, 229, 255, 0.25)"
+    },
+    "secondary": {
+      "default": "#3B82F6",
+      "hover": "#60A5FA",
+      "active": "#2563EB"
+    },
+    "neutral": {
+      "50": "#F8FAFC",
+      "100": "#F1F5F9",
+      "200": "#E2E8F0",
+      "300": "#CBD5E1",
+      "400": "#94A3B8",
+      "500": "#64748B",
+      "600": "#475569",
+      "700": "#334155",
+      "800": "#1E293B",
+      "900": "#0F172A",
+      "950": "#020617"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#94A3B8",
+      "muted": "#475569",
+      "on_primary": "#000000"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.08)",
+      "hover": "rgba(255, 255, 255, 0.15)",
+      "focus": "#00E5FF"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "sizes": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-light",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-medium",
+      "h3": "text-xl sm:text-2xl tracking-tight font-medium",
+      "h4": "text-lg sm:text-xl tracking-tight font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-snug",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-neutral-400"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Tailwind default (generous p-6, p-8, p-12 for containers)",
+    "grid_modes": {
+      "marketing": "grid-cols-1 md:grid-cols-12 gap-8 to gap-12. Asymmetric bento layout.",
+      "dashboard": "grid-cols-1 md:grid-cols-4 gap-6. Dense 'Control Room' protocol."
+    },
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "border_radius": "rounded-xl for cards, rounded-2xl for modals, rounded-full for pills/buttons"
+  },
+  "surfaces_and_effects": {
+    "glassmorphism": "backdrop-blur-xl bg-slate-900/60 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.25)]",
+    "tracing_beam": "Card wrapper with absolute inset-0 rounded-xl border border-transparent [mask-image:linear-gradient(white,white)] before:absolute before:inset-0 before:bg-[conic-gradient(from_90deg_at_50%_50%,#00000000_50%,#00E5FF_100%)] before:opacity-20 hover:before:opacity-100 before:transition-opacity",
+    "shadows": {
+      "soft": "shadow-lg shadow-black/20",
+      "glow": "shadow-[0_0_20px_rgba(0,229,255,0.15)]",
+      "none": "shadow-none"
+    }
+  },
+  "components": {
+    "navigation": {
+      "type": "fixed top-0 w-full z-50",
+      "surface": "glassmorphism",
+      "links": "text-sm font-medium text-neutral-300 hover:text-white transition-colors"
+    },
+    "sidebar": {
+      "width": "w-64",
+      "surface": "bg-[#0B101E] border-r border-white/10",
+      "active_state": "bg-white/5 text-primary border-r-2 border-primary"
+    },
+    "buttons": {
+      "primary": "bg-primary text-black hover:bg-primary-hover font-medium rounded-full px-6 py-2.5 transition-all duration-300 hover:shadow-glow",
+      "secondary": "bg-white/5 text-white hover:bg-white/10 border border-white/10 rounded-full px-6 py-2.5 transition-all duration-300",
+      "ghost": "text-neutral-300 hover:text-white hover:bg-white/5 rounded-full px-4 py-2 transition-all duration-300"
+    },
+    "cards": {
+      "base": "bg-[#111827] border border-white/10 rounded-xl p-6 transition-all duration-300 hover:border-white/20 hover:shadow-soft"
+    },
+    "inputs": {
+      "base": "bg-[#0F172A] border border-white/10 rounded-lg px-4 py-2 text-white focus:border-primary focus:ring-1 focus:ring-primary transition-all placeholder:text-neutral-500"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-in-out",
+    "page_transition": "framer-motion initial opacity-0 translate-y-4 animate to opacity-100 translate-y-0 duration-500",
+    "list_stagger": "framer-motion staggerChildren 0.1"
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1773999088224-30bc9c891205?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxkYXJrJTIwYmx1ZSUyMGdsb3dpbmclMjB0ZWNobm9sb2d5JTIwYWJzdHJhY3R8ZW58MHx8fHwxNzc1MTIzMTI1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract glowing blue and teal lights on black background for the main hero section",
+      "category": "hero"
+    },
+    "auth_background": {
+      "url": "https://images.unsplash.com/photo-1762278804884-5680cd6725a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwzfHxkYXJrJTIwYmx1ZSUyMGdsb3dpbmclMjB0ZWNobm9sb2d5JTIwYWJzdHJhY3R8ZW58MHx8fHwxNzc1MTIzMTI1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract green and blue light streaks on dark background for the authentication split screen",
+      "category": "auth"
+    },
+    "team_diverse": {
+      "url": "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NzUxMjMxMTB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Diverse group of professionals standing together indoors, useful for landing page trust/testimonials section",
+      "category": "testimonial"
+    },
+    "copilot_abstract": {
+      "url": "https://images.unsplash.com/photo-1743167150074-4fe3fd1cd2b6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRhcmslMjBibHVlJTIwZ2VvbWV0cmljfGVufDB8fHx8MTc3NTEyMzExMHww&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract black and dark blue lines/shapes, for AI copilot header background",
+      "category": "dashboard"
+    }
+  },
+  "accessibility": {
+    "focus_states": "outline-none ring-2 ring-primary ring-offset-2 ring-offset-[#0B101E]",
+    "contrast": "Ensure pure white text on dark blue/slate backgrounds for APCA/WCAG AA compliance. Use text-shadow if overlaying images.",
+    "testing": "All interactive elements MUST include data-testid attribute formatted as kebab-case based on role (e.g., data-testid='login-submit-button')."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "stroke-width-1.5, size-5 for body, size-4 for small labels"
+  },
+  "instructions_to_main_agent": [
+    "Implement pure HTML+Tailwind for Marketing/Landing Pages. Avoid rigid Shadcn components for marketing layouts to ensure creative freedom.",
+    "Use Shadcn components for Auth, Dashboard, and AI Copilot interfaces, customizing border radius to `rounded-xl` and updating colors to match the ORI dark theme.",
+    "Implement the bento grid (Mode B - Control Room) for the dashboard. Ensure tight gaps (gap-6) and pure 100% height stretching.",
+    "Ensure all buttons, links, and forms include data-testid attributes.",
+    "Do not use generic 'Inter' for headings. Use 'Outfit' for headings with 'tracking-tight' letter spacing.",
+    "Apply 'glassmorphism' class strategies for sticky headers and modals.",
+    "Incorporate the primary 'electric blue' (#00E5FF) sparingly to guide focus (e.g., active states, CTA buttons, and subtle glows). Do not overuse.",
+    "Integrate the provided Unsplash media URLs precisely where requested (Hero, Auth split screen, AI Copilot header).",
+    "Replace all placeholder brand references with 'ORI'."
+  ]
+}
